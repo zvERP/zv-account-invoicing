@@ -67,6 +67,12 @@ class TestLateInterestInvoice(AccountTestInvoicingCommon):
         self.assertEqual(config.rate, 10.40)
         self.assertEqual(config.compensation, 40.0)
 
+    def test_config_action_open(self):
+        action = self.env["account.late.interest.config"].action_open()
+        self.assertEqual(action["res_model"], "account.late.interest.config")
+        self.assertEqual(action["view_mode"], "form")
+        self.assertEqual(action["res_id"], self.config.id)
+
     def test_untagged_partner_has_no_interest(self):
         invoice = self._paid_invoice(self.partner_b, "2025-03-15")
         self.assertFalse(invoice.late_interest_enabled)
@@ -110,3 +116,60 @@ class TestLateInterestInvoice(AccountTestInvoicingCommon):
         report = self.env.ref("account_invoice_late_interest.action_report_late_interest_claim")
         with self.assertRaises(UserError):
             self.env["ir.actions.report"]._render_qweb_html(report.report_name, invoice.ids)
+
+    def test_claim_addressee(self):
+        invoice = self._paid_invoice(self.partner_a, "2025-04-01")
+        invoice.late_interest_due_date_manual = date(2025, 3, 2)
+        report = self.env.ref("account_invoice_late_interest.action_report_late_interest_claim")
+
+        self.partner_a.late_interest_addressee = "AL EXCMO. CONCELLO DE LUGO"
+        html, _ = self.env["ir.actions.report"]._render_qweb_html(report.report_name, invoice.ids)
+        self.assertIn(b"AL EXCMO. CONCELLO DE LUGO", html)
+
+        # Sin encabezado propio se usa «AL EXCMO. » + nombre del cliente
+        self.partner_a.late_interest_addressee = False
+        html, _ = self.env["ir.actions.report"]._render_qweb_html(report.report_name, invoice.ids)
+        self.assertIn(b"AL EXCMO. PARTNER_A", html)
+
+    def test_late_interest_detail_html(self):
+        invoice = self._paid_invoice(self.partner_a, "2025-02-15")
+        self.assertIn("<table", invoice.late_interest_detail_html)
+        self.assertIn(
+            str(invoice.late_interest_days), invoice.late_interest_detail_html
+        )
+
+        on_time = self._paid_invoice(self.partner_b, "2025-03-15")
+        self.assertFalse(on_time.late_interest_detail_html)
+
+    def test_inherited_views(self):
+        move_view = self.env["account.move"].get_view(
+            self.env.ref("account.view_move_form").id, "form"
+        )
+        self.assertIn("late_interest_tab", move_view["arch"])
+        partner_view = self.env["res.partner"].get_view(
+            self.env.ref("account.view_partner_property_form").id, "form"
+        )
+        self.assertIn("late_interest_addressee", partner_view["arch"])
+
+
+@tagged("post_install", "-at_install")
+class TestLateInterestConfig(AccountTestInvoicingCommon):
+    def test_company_defaults(self):
+        company = self.env.company
+        company.write({
+            "street": "Rúa de Proba 1",
+            "street2": "1º",
+            "zip": "15001",
+            "city": "A Coruña",
+            "state_id": self.env.ref("base.state_es_c").id,
+        })
+        config = self.env["account.late.interest.config"].create({
+            "company_id": company.id,
+        })
+        self.assertEqual(
+            config.notification_address,
+            f"Rúa de Proba 1, 1º, 15001 A Coruña, {company.state_id.name}",
+        )
+        self.assertEqual(config.city, "A Coruña")
+        # _rec_name es la compañía
+        self.assertEqual(config.display_name, company.display_name)

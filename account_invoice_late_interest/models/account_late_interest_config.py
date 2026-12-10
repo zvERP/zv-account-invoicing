@@ -1,4 +1,4 @@
-from odoo import _, api, fields, models
+from odoo import api, fields, models
 
 
 class AccountLateInterestConfig(models.Model):
@@ -82,7 +82,7 @@ class AccountLateInterestConfig(models.Model):
         )
         return {
             "type": "ir.actions.act_window",
-            "name": _("Intereses de demora"),
+            "name": self.env._("Intereses de demora"),
             "res_model": self._name,
             "res_id": config.id,
             "view_mode": "form",

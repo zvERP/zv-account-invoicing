@@ -18,38 +18,38 @@
         <t t-call="web.basic_layout">
             <div class="page" style="font-family: Helvetica, Arial, sans-serif; font-size: 12pt; line-height: 1.45; text-align: justify;">
                 <t t-if="not d['applicable']">
-                    <p>La factura <t t-esc="o.name"/> no ha devengado intereses de demora.</p>
+                    <p>La factura <t t-out="o.name"/> no ha devengado intereses de demora.</p>
                 </t>
                 <t t-else="">
-                    <h4 style="font-size: 14pt; margin-bottom: 30px;" t-esc="v['addressee_heading']"/>
+                    <h4 style="font-size: 14pt; margin-bottom: 30px;" t-out="v['addressee_heading']"/>
 
                     <p>
-                        <t t-esc="v['representative_name']"/>, con DNI Nº <t t-esc="v['representative_vat']"/>, y
-                        domicilio, a efectos de notificaciones en <t t-esc="v['notification_address'].upper()"/>;
+                        <t t-out="v['representative_name']"/>, con DNI Nº <t t-out="v['representative_vat']"/>, y
+                        domicilio, a efectos de notificaciones en <t t-out="v['notification_address'].upper()"/>;
                         actuando en nombre y representación de la mercantil
-                        <t t-esc="v['claimant_name'].upper()"/>, conforme establece
+                        <t t-out="v['claimant_name'].upper()"/>, conforme establece
                         el artículo 5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común
                         de las Administraciones Públicas, y para lo cual se acompaña
-                        <t t-esc="v['representation_document']"/>, EXPONGO:
+                        <t t-out="v['representation_document']"/>, EXPONGO:
                     </p>
 
                     <p>
-                        <b>PRIMERO.-</b> En fecha <t t-esc="v['fmt_date'](o.invoice_date)"/> el abajo firmante emitió a
-                        <t t-esc="v['addressee_name'].upper()"/> la factura <t t-esc="o.name"/> por
-                        <t t-esc="v['contract_description']"/>, que ha consistido en los trabajos descritos en la
+                        <b>PRIMERO.-</b> En fecha <t t-out="v['fmt_date'](o.invoice_date)"/> el abajo firmante emitió a
+                        <t t-out="v['addressee_name'].upper()"/> la factura <t t-out="o.name"/> por
+                        <t t-out="v['contract_description']"/>, que ha consistido en los trabajos descritos en la
                         factura.
                     </p>
 
                     <p>
                         <b>SEGUNDO.-</b> El abajo firmante, en representación de la entidad
-                        <t t-esc="v['claimant_name'].upper()"/>, presentó la correspondiente factura a través del Punto
+                        <t t-out="v['claimant_name'].upper()"/>, presentó la correspondiente factura a través del Punto
                         General de Entrada de Facturas Electrónicas (FACe), en fecha
-                        <t t-esc="v['fmt_date'](v['registration_date'])"/>, tal y como se puede verificar con el
+                        <t t-out="v['fmt_date'](v['registration_date'])"/>, tal y como se puede verificar con el
                         justificante que se adjunta como Documento Nº1.
                     </p>
 
                     <p t-if="v['recognition_date']">
-                        Dicha factura cambió de estado, en fecha <t t-esc="v['fmt_date'](v['recognition_date'])"/>, al
+                        Dicha factura cambió de estado, en fecha <t t-out="v['fmt_date'](v['recognition_date'])"/>, al
                         estado CONTABILIZADA LA OBLIGACIÓN RECONOCIDA. Se adjunta justificante notificado por correo
                         electrónico, como Documento Nº2.
                     </p>
@@ -77,17 +77,17 @@
 
                     <p>
                         <b>CUARTO.-</b> Que
-                        <t t-if="d['fully_paid']">transcurrieron <t t-esc="v['days_since_registration']"/> días desde
+                        <t t-if="d['fully_paid']">transcurrieron <t t-out="v['days_since_registration']"/> días desde
                             la presentación de la factura anteriormente mencionada y el pago de la misma.</t>
-                        <t t-else="">han transcurrido <t t-esc="v['days_since_registration']"/> días desde la
+                        <t t-else="">han transcurrido <t t-out="v['days_since_registration']"/> días desde la
                             presentación de la factura anteriormente mencionada sin que se haya producido su pago
                             completo.</t>
                     </p>
 
                     <p style="page-break-before: always;">
                         <b>QUINTO.-</b> Los intereses de demora y la indemnización por costes de cobro ascienden a
-                        <t t-esc="v['fmt_amount'](d['total'])"/>, tomando como base
-                        <t t-esc="v['fmt_amount'](d['base'])"/>, importe total de la factura (IVA incluido),
+                        <t t-out="v['fmt_amount'](d['total'])"/>, tomando como base
+                        <t t-out="v['fmt_amount'](d['base'])"/>, importe total de la factura (IVA incluido),
                         conforme a la siguiente liquidación:
                     </p>
 
@@ -109,29 +109,29 @@
                         </thead>
                         <tbody>
                             <tr t-foreach="d['segments']" t-as="seg">
-                                <td t-esc="v['fmt_date'](seg['date_from'])"/>
-                                <td t-esc="v['fmt_date'](seg['date_to'])"/>
-                                <td class="text-end" t-esc="seg['days']"/>
-                                <td class="text-end" t-esc="v['fmt_amount'](seg['base'])"/>
-                                <td class="text-end"><t t-esc="v['fmt_rate'](seg['rate'])"/> %</td>
-                                <td class="text-end" t-esc="v['fmt_amount'](seg['interest'])"/>
+                                <td t-out="v['fmt_date'](seg['date_from'])"/>
+                                <td t-out="v['fmt_date'](seg['date_to'])"/>
+                                <td class="text-end" t-out="seg['days']"/>
+                                <td class="text-end" t-out="v['fmt_amount'](seg['base'])"/>
+                                <td class="text-end"><t t-out="v['fmt_rate'](seg['rate'])"/> %</td>
+                                <td class="text-end" t-out="v['fmt_amount'](seg['interest'])"/>
                             </tr>
                         </tbody>
                     </table>
 
                     <p style="margin-left: 10px;">
-                        Intereses: <t t-esc="v['fmt_amount'](d['interest'])"/>.<br/>
+                        Intereses: <t t-out="v['fmt_amount'](d['interest'])"/>.<br/>
                         Indemnización por costes de cobro (art. 8 Ley 3/2004):
-                        <t t-esc="v['fmt_amount'](d['compensation'])"/>.<br/>
-                        <b>Total: <t t-esc="v['fmt_amount'](d['total'])"/>.</b>
+                        <t t-out="v['fmt_amount'](d['compensation'])"/>.<br/>
+                        <b>Total: <t t-out="v['fmt_amount'](d['total'])"/>.</b>
                     </p>
 
                     <p>
                         Por todo lo anterior, y con amparo en lo dispuesto en el artículo 199 de la Ley 9/2017, de 8
-                        de noviembre, de Contratos del Sector Público, SOLICITO a <t t-esc="v['addressee_name'].upper()"/> que
+                        de noviembre, de Contratos del Sector Público, SOLICITO a <t t-out="v['addressee_name'].upper()"/> que
                         proceda a cumplir con su obligación de satisfacer los correspondientes intereses de demora
-                        desde el <t t-esc="v['fmt_date'](d['segments'][0]['date_from'])"/> hasta el
-                        <t t-esc="v['fmt_date'](d['end_date'])"/>,
+                        desde el <t t-out="v['fmt_date'](d['segments'][0]['date_from'])"/> hasta el
+                        <t t-out="v['fmt_date'](d['end_date'])"/>,
                         <t t-if="d['fully_paid']">fecha de su completo pago,</t>
                         <t t-else="">fecha de cálculo, y en adelante hasta la fecha de su completo pago,</t>
                         haciendo en este momento expresa indicación de que, tal y como señala el mencionado precepto,
@@ -142,11 +142,11 @@
                     </p>
 
                     <p style="margin-top: 40px;">
-                        <t t-if="v['city']">En <t t-esc="v['city']"/>, a</t><t t-else="">A</t>
-                        <t t-esc="v['fmt_date'](v['claim_date'])"/>.
+                        <t t-if="v['city']">En <t t-out="v['city']"/>, a</t><t t-else="">A</t>
+                        <t t-out="v['fmt_date'](v['claim_date'])"/>.
                     </p>
                     <p style="margin-top: 70px;">
-                        Fdo.: <t t-esc="v['representative_name']"/>
+                        Fdo.: <t t-out="v['representative_name']"/>
                     </p>
                 </t>
             </div>
