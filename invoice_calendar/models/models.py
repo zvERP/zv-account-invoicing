@@ -1,4 +1,5 @@
-from odoo import models, fields
+from odoo import api, fields, models
+
 
 class AccountMove(models.Model):
     _inherit = "account.move"
@@ -6,20 +7,15 @@ class AccountMove(models.Model):
     color_index = fields.Integer(
         string="Color Index",
         compute="_compute_color_index",
-        store=True
+        store=True,
     )
 
+    @api.depends("move_type", "payment_state")
     def _compute_color_index(self):
-        for record in self:
-            if record.move_type == 'in_invoice':
-                if record.payment_state == 'paid':
-                    record.color_index = 10
-                else:
-                    record.color_index = 1
-            elif record.move_type == 'out_invoice':
-                if record.payment_state == 'paid':
-                    record.color_index = 10
-                else:
-                    record.color_index = 2
+        for move in self:
+            if move.move_type == "in_invoice":
+                move.color_index = 10 if move.payment_state == "paid" else 1
+            elif move.move_type == "out_invoice":
+                move.color_index = 10 if move.payment_state == "paid" else 2
             else:
-                record.color_index = 0
+                move.color_index = 0

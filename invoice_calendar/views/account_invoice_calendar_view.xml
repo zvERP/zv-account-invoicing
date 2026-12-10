@@ -17,7 +17,7 @@
                       mode="month"
                       create="false">
                 <field name="invoice_date_due"/>
-		<field name="invoice_date"/>
+                <field name="invoice_date"/>
                 <field name="partner_id"/>
                 <field name="amount_residual"/>
                 <field name="move_type"/>
