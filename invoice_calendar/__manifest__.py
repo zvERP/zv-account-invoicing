@@ -1,6 +1,6 @@
 {
     'name': 'Account Invoice Calendar',
-    'version': '16.0.1.0.0',
+    'version': "18.0.1.0.0",
     'category': 'Accounting',
     'summary': 'Shows unpaid invoice due dates in the calendar.',
     'description': 'Display due dates of unpaid invoices in the calendar view.',
