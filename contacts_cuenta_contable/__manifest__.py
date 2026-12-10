@@ -1,5 +1,5 @@
 {
-    "name": "Partner Tree Account Fields",
+    "name": "Partner List Account Fields",
     "version": "18.0.1.0.0",
     "summary": "Extends partner list view to include account fields",
     "author": "zvERP.com",
