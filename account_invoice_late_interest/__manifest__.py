@@ -1,6 +1,6 @@
 {
     "name": "Intereses de demora en facturas",
-    "version": "16.0.1.0.0",
+    "version": "18.0.1.0.0",
     "category": "Accounting",
     "summary": "Calcula los intereses de demora (Ley 3/2004) en facturas vencidas "
     "y genera el escrito de reclamación.",
