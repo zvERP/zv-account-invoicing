@@ -1,7 +1,7 @@
 {
     "name": "Partner Tree Account Fields",
-    "version": "16.0.1.0.0",
-    "summary": "Extends partner tree view to include account fields",
+    "version": "18.0.1.0.0",
+    "summary": "Extends partner list view to include account fields",
     "author": "zvERP.com",
     "website": "https://www.zverp.com",
     "category": "Customizations",
