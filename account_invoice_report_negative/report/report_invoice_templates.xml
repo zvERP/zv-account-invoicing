@@ -1,43 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <!-- Primary inheritance creates separate templates; standard reports keep
-         their original document and shared tax totals templates. -->
-    <template id="tax_groups_totals_negative"
-              inherit_id="account.tax_groups_totals" primary="True">
-        <xpath expr="//t[@t-esc=&quot;amount_by_group['formatted_tax_group_base_amount']&quot;]" position="attributes">
-            <attribute name="t-esc">-amount_by_group['tax_group_base_amount']</attribute>
-            <attribute name="t-options">{'widget': 'monetary', 'display_currency': o.currency_id}</attribute>
+         their original document and shared tax totals templates.
+         Odoo 18 merged the former "account.tax_groups_totals" template into
+         "account.document_tax_totals_template", so the tax groups are negated
+         directly in the tax totals template. -->
+    <template id="document_tax_totals_negative"
+              inherit_id="account.document_tax_totals" primary="True">
+        <xpath expr="//span[@t-out=&quot;subtotal['base_amount_currency']&quot;]" position="attributes">
+            <attribute name="t-out">-subtotal['base_amount_currency']</attribute>
         </xpath>
-        <xpath expr="//t[@t-if]//span[@t-esc=&quot;amount_by_group['formatted_tax_group_amount']&quot;]" position="attributes">
-            <attribute name="t-esc">-amount_by_group['tax_group_amount']</attribute>
-            <attribute name="t-options">{'widget': 'monetary', 'display_currency': o.currency_id}</attribute>
+        <!-- Both tax group branches: without and with a base amount. Only the
+             first node of an xpath is located, so each one needs its own spec. -->
+        <xpath expr="//t[contains(@t-if, 'display_base_amount_currency')]//span[@t-out=&quot;tax_group['tax_amount_currency']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_group['tax_amount_currency']</attribute>
         </xpath>
-        <xpath expr="//t[@t-else]//span[@t-esc=&quot;amount_by_group['formatted_tax_group_amount']&quot;]" position="attributes">
-            <attribute name="t-esc">-amount_by_group['tax_group_amount']</attribute>
-            <attribute name="t-options">{'widget': 'monetary', 'display_currency': o.currency_id}</attribute>
+        <xpath expr="//t[@t-else='']//span[@t-out=&quot;tax_group['tax_amount_currency']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_group['tax_amount_currency']</attribute>
+        </xpath>
+        <xpath expr="//t[@t-else='']//span[@t-out=&quot;tax_group['display_base_amount_currency']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_group['display_base_amount_currency']</attribute>
+        </xpath>
+        <xpath expr="//span[@t-out=&quot;tax_totals['cash_rounding_base_amount_currency']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_totals['cash_rounding_base_amount_currency']</attribute>
+        </xpath>
+        <xpath expr="//strong[@t-out=&quot;tax_totals['total_amount_currency']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_totals['total_amount_currency']</attribute>
         </xpath>
     </template>
 
-    <template id="document_tax_totals_negative"
-              inherit_id="account.document_tax_totals" primary="True">
-        <xpath expr="//span[@t-esc=&quot;subtotal['formatted_amount']&quot;]" position="attributes">
-            <attribute name="t-esc">-subtotal['amount']</attribute>
-            <attribute name="t-options">{'widget': 'monetary', 'display_currency': o.currency_id}</attribute>
+    <!-- Company currency totals, printed below the invoice currency ones when
+         the company displays them (Odoo 18 feature). -->
+    <template id="document_tax_totals_company_currency_negative"
+              inherit_id="account.document_tax_totals_company_currency_template" primary="True">
+        <xpath expr="//span[@t-out=&quot;subtotal['base_amount']&quot;]" position="attributes">
+            <attribute name="t-out">-subtotal['base_amount']</attribute>
         </xpath>
-        <xpath expr="//t[@t-call='account.tax_groups_totals']" position="attributes">
-            <attribute name="t-call">account_invoice_report_negative.tax_groups_totals_negative</attribute>
+        <xpath expr="//t[contains(@t-if, 'display_base_amount')]//span[@t-out=&quot;tax_group['tax_amount']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_group['tax_amount']</attribute>
         </xpath>
-        <xpath expr="//span[@t-esc=&quot;tax_totals['formatted_rounding_amount']&quot;]" position="attributes">
-            <attribute name="t-esc">-tax_totals['rounding_amount']</attribute>
-            <attribute name="t-options">{'widget': 'monetary', 'display_currency': o.currency_id}</attribute>
+        <xpath expr="//t[@t-else='']//span[@t-out=&quot;tax_group['tax_amount']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_group['tax_amount']</attribute>
         </xpath>
-        <xpath expr="//span[@t-esc=&quot;tax_totals['formatted_amount_total_rounded']&quot;]" position="attributes">
-            <attribute name="t-esc">-tax_totals['amount_total_rounded']</attribute>
-            <attribute name="t-options">{'widget': 'monetary', 'display_currency': o.currency_id}</attribute>
+        <xpath expr="//span[@t-out=&quot;tax_group['display_base_amount']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_group['display_base_amount']</attribute>
         </xpath>
-        <xpath expr="//span[@t-esc=&quot;tax_totals['formatted_amount_total']&quot;]" position="attributes">
-            <attribute name="t-esc">-tax_totals['amount_total']</attribute>
-            <attribute name="t-options">{'widget': 'monetary', 'display_currency': o.currency_id}</attribute>
+        <xpath expr="//strong[@t-out=&quot;tax_totals['total_amount']&quot;]" position="attributes">
+            <attribute name="t-out">-tax_totals['total_amount']</attribute>
         </xpath>
     </template>
 
@@ -49,43 +58,36 @@
         </xpath>
         <xpath expr="//span[@t-field='line.price_subtotal']" position="replace">
             <span class="text-nowrap" t-out="-line.price_subtotal"
-                  t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"
-                  groups="account.group_show_line_subtotals_tax_excluded"/>
+                  t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/>
         </xpath>
-        <xpath expr="//span[@t-field='line.price_total']" position="replace">
-            <span class="text-nowrap" t-out="-line.price_total"
-                  t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"
-                  groups="account.group_show_line_subtotals_tax_included"/>
-        </xpath>
-        <xpath expr="//span[@t-esc='current_subtotal']" position="attributes">
-            <attribute name="t-esc">-current_subtotal</attribute>
+        <xpath expr="//span[@t-out='current_subtotal']" position="attributes">
+            <attribute name="t-out">-current_subtotal</attribute>
         </xpath>
         <xpath expr="//t[@t-call='account.document_tax_totals']" position="attributes">
             <attribute name="t-call">account_invoice_report_negative.document_tax_totals_negative</attribute>
         </xpath>
-        <xpath expr="//span[@t-esc=&quot;payment_vals['amount']&quot;]" position="attributes">
-            <attribute name="t-esc">-payment_vals['amount']</attribute>
+        <xpath expr="//t[@t-call='account.document_tax_totals_company_currency_template']" position="attributes">
+            <attribute name="t-call">account_invoice_report_negative.document_tax_totals_company_currency_negative</attribute>
+        </xpath>
+        <xpath expr="//span[@t-out=&quot;payment_vals['amount']&quot;]" position="attributes">
+            <attribute name="t-out">-payment_vals['amount']</attribute>
         </xpath>
         <xpath expr="//span[@t-field='o.amount_residual']" position="replace">
             <span t-out="-o.amount_residual"
                   t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/>
         </xpath>
-        <xpath expr="//td[@t-esc=&quot;term.get('amount')&quot;]" position="attributes">
-            <attribute name="t-esc">-term.get('amount')</attribute>
-        </xpath>
-        <xpath expr="//span[@t-esc=&quot;term.get('discount_amount_currency')&quot;]" position="attributes">
-            <attribute name="t-esc">-term.get('discount_amount_currency')</attribute>
+        <xpath expr="//t[@t-out=&quot;term.get('amount')&quot;]" position="attributes">
+            <attribute name="t-out">-term.get('amount')</attribute>
         </xpath>
     </template>
 
     <template id="report_invoice_negative"
-              inherit_id="account.report_invoice_with_payments" primary="True">
+              inherit_id="account.report_invoice" primary="True">
         <xpath expr="//t[@t-call='account.report_invoice_document']" position="replace">
-            <t t-if="o._get_name_invoice_report() == 'account.report_invoice_document'">
-                <t t-if="o.move_type in ('out_refund', 'in_refund')"
-                   t-call="account_invoice_report_negative.report_invoice_document_negative" t-lang="lang"/>
-                <t t-else="" t-call="account.report_invoice_document" t-lang="lang"/>
-            </t>
+            <t t-set="print_with_payments" t-value="True"/>
+            <t t-if="o.move_type in ('out_refund', 'in_refund')"
+               t-call="account_invoice_report_negative.report_invoice_document_negative" t-lang="lang"/>
+            <t t-else="" t-call="account.report_invoice_document" t-lang="lang"/>
         </xpath>
     </template>
 </odoo>

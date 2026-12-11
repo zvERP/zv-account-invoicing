@@ -1,32 +1,27 @@
-/** @odoo-module **/
-
 import { patch } from "@web/core/utils/patch";
 import { ActionMenus } from "@web/search/action_menus/action_menus";
 
-patch(ActionMenus.prototype, "account_invoice_report_negative", {
-    async setActionItems(props) {
-        // Call _super before awaiting: Odoo restores it after this invocation.
-        const actionItems = this._super(...arguments);
+patch(ActionMenus.prototype, {
+    async loadAvailablePrintItems() {
+        // Load the standard print options first: the credit note check needs an
+        // RPC round-trip, and the print menu is only built when it opens.
+        const printItems = await super.loadAvailablePrintItems();
         this.canPrintNegativeInvoice = false;
         if (
-            props.resModel === "account.move" &&
-            (props.items.print || []).some((action) => action.negative_invoice_report)
+            this.props.resModel === "account.move" &&
+            (this.props.items.print || []).some((action) => action.negative_invoice_report)
         ) {
             this.canPrintNegativeInvoice = await this.orm.call(
                 "account.move",
                 "can_print_negative_invoice",
-                [props.getActiveIds()],
+                [this.props.getActiveIds()],
                 {
-                    domain: props.isDomainSelected ? props.domain || [] : null,
-                    context: props.context,
+                    domain: this.props.isDomainSelected ? this.props.domain || [] : null,
+                    context: this.props.context,
                 }
             );
         }
-        return actionItems;
-    },
-
-    get printItems() {
-        return this._super().filter(
+        return printItems.filter(
             ({ action }) => !action.negative_invoice_report || this.canPrintNegativeInvoice
         );
     },

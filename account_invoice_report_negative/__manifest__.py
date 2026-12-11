@@ -15,12 +15,8 @@
         "web.assets_backend": [
             "account_invoice_report_negative/static/src/js/action_menus.js",
         ],
-        "web.qunit_suite_tests": [
-            ("include", "account_invoice_report_negative.assets_tests"),
-        ],
-        "account_invoice_report_negative.assets_tests": [
-            "bus/static/tests/helpers/**/*.js",
-            "account_invoice_report_negative/static/tests/action_menus_tests.js",
+        "web.assets_unit_tests": [
+            "account_invoice_report_negative/static/tests/**/*.test.js",
         ],
     },
     "installable": True,
