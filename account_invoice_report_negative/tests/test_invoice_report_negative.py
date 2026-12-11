@@ -79,6 +79,49 @@ class TestInvoiceReportNegative(AccountTestInvoicingCommon):
             "Imprimir factura (en negativo)",
         )
 
+    def test_only_negative_report_has_conditional_visibility(self):
+        views = self.env["account.move"].get_views([
+            (self.env.ref("account.view_move_form").id, "form"),
+            (self.env.ref("account.view_invoice_tree").id, "list"),
+        ], options={"toolbar": True})["views"]
+        standard = self.env.ref("account.account_invoices")
+        for view in views.values():
+            reports = {action["id"]: action for action in view["toolbar"]["print"]}
+            self.assertTrue(reports[self.negative_report.id]["negative_invoice_report"])
+            self.assertNotIn("negative_invoice_report", reports[standard.id])
+        # Decorating a loaded view must not modify cached action bindings.
+        bindings = self.env["ir.actions.actions"].get_bindings("account.move")
+        self.assertTrue(all("negative_invoice_report" not in action for action in bindings["report"]))
+
+    def test_print_option_requires_only_credit_notes(self):
+        moves = self.env["account.move"]
+        refunds = self._invoice("out_refund") | self._invoice("in_refund")
+        self.assertFalse(moves.can_print_negative_invoice([]))
+        self.assertTrue(moves.can_print_negative_invoice(refunds.ids))
+        for refund in refunds:
+            self.assertTrue(moves.can_print_negative_invoice(refund.ids))
+        for move_type in ("out_invoice", "in_invoice", "out_receipt", "in_receipt"):
+            invoice = self._invoice(move_type)
+            self.assertFalse(moves.can_print_negative_invoice(invoice.ids))
+            self.assertFalse(moves.can_print_negative_invoice((refunds | invoice).ids))
+            self.assertFalse(
+                moves.with_context(default_move_type="out_refund").can_print_negative_invoice(invoice.ids)
+            )
+
+    def test_select_all_checks_the_entire_domain(self):
+        moves = self.env["account.move"]
+        refunds = self._invoice("out_refund") | self._invoice("in_refund")
+        invoice = self._invoice("out_invoice")
+        self.assertTrue(moves.can_print_negative_invoice(
+            refunds[:1].ids, domain=[("id", "in", refunds.ids)],
+        ))
+        self.assertFalse(moves.can_print_negative_invoice(
+            refunds[:1].ids, domain=[("id", "in", (refunds | invoice).ids)],
+        ))
+        self.assertFalse(moves.can_print_negative_invoice(
+            refunds.ids, domain=[("id", "=", 0)],
+        ))
+
     def test_customer_and_vendor_credit_notes(self):
         for move_type in ("out_refund", "in_refund"):
             with self.subTest(move_type=move_type):
