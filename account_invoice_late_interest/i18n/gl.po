@@ -1,0 +1,750 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: account_invoice_late_interest\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: Galician\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid "+ indemnización por costes de cobro:"
+msgstr "+ indemnización por custos de cobramento:"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ", EXPONGO:"
+msgstr ", EXPONO:"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+", al\n"
+"                        estado CONTABILIZADA LA OBLIGACIÓN RECONOCIDA. Se adjunta justificante notificado por correo\n"
+"                        electrónico, como Documento Nº2."
+msgstr ""
+", ao\n"
+"                        estado CONTABILIZADA A OBRIGA RECOÑECIDA. Xúntase xustificante notificado por correo\n"
+"                        electrónico, como Documento Nº2."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ", con DNI Nº"
+msgstr ", con DNI Nº"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+", conforme establece\n"
+"                        el artículo 5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común\n"
+"                        de las Administraciones Públicas, y para lo cual se acompaña"
+msgstr ""
+", conforme establece\n"
+"                        o artigo 5 da Lei 39/2015, do 1 de outubro, do Procedemento Administrativo Común\n"
+"                        das Administracións Públicas, e para o cal se acompaña"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+", importe total de la factura (IVA incluido),\n"
+"                        conforme a la siguiente liquidación:"
+msgstr ""
+", importe total da factura (IVE incluído),\n"
+"                        conforme á seguinte liquidación:"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+", presentó la correspondiente factura a través del Punto\n"
+"                        General de Entrada de Facturas Electrónicas (FACe), en fecha"
+msgstr ""
+", presentou a correspondente factura a través do Punto\n"
+"                        Xeral de Entrada de Facturas Electrónicas (FACe), en data"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+", que ha consistido en los trabajos descritos en la\n"
+"                        factura."
+msgstr ""
+", que consistiu nos traballos descritos na\n"
+"                        factura."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+", tal y como se puede verificar con el\n"
+"                        justificante que se adjunta como Documento Nº1."
+msgstr ""
+", tal e como se pode verificar co\n"
+"                        xustificante que se achega como Documento Nº1."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ", tomando como base"
+msgstr ", tomando como base"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+", y\n"
+"                        domicilio, a efectos de notificaciones en"
+msgstr ""
+", e\n"
+"                        domicilio, a efectos de notificacións en"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ".<br/>"
+msgstr ""
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+".<br/>\n"
+"                        Indemnización por costes de cobro (art. 8 Ley 3/2004):"
+msgstr ""
+".<br/>\n"
+"                        Indemnización por custos de cobramento (art. 8 Lei 3/2004):"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+";\n"
+"                        actuando en nombre y representación de la mercantil"
+msgstr ""
+";\n"
+"                        actuando en nome e representación da mercantil"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "<b>CUARTO.-</b> Que"
+msgstr "<b>CUARTO.-</b> Que"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "<b>PRIMERO.-</b> En fecha"
+msgstr "<b>PRIMEIRO.-</b> En data"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"<b>QUINTO.-</b> Los intereses de demora y la indemnización por costes de "
+"cobro ascienden a"
+msgstr ""
+"<b>QUINTO.-</b> Os xuros de demora e a indemnización por custos de "
+"cobramento ascenden a"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "<b>SEGUNDO.-</b> El abajo firmante, en representación de la entidad"
+msgstr "<b>SEGUNDO.-</b> O abaixo asinante, en representación da entidade"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"<b>TERCERO.-</b> Que el apartado 4 del artículo 198 de la Ley 9/2017, de 8 de noviembre, de\n"
+"                        Contratos del Sector Público señala lo siguiente:"
+msgstr ""
+"<b>TERCEIRO.-</b> Que o apartado 4 do artigo 198 da Lei 9/2017, do 8 de novembro, de\n"
+"                        Contratos do Sector Público sinala o seguinte:"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_partner_property_form_late_interest
+msgid "AL EXCMO. CONCELLO DE ..."
+msgstr "AO EXCMO. CONCELLO DE ..."
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__representation_document
+msgid "Acreditación de la representación"
+msgstr "Acreditación da representación"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_account_late_interest_config_form
+msgid "Aplicar a"
+msgstr "Aplicar a"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Base"
+msgstr "Base"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_base
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_base
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_base
+msgid "Base de cálculo (IVA incluido)"
+msgstr "Base de cálculo (IVE incluído)"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_end_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_end_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_end_date
+msgid "Calculado hasta"
+msgstr "Calculado ata"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_fully_paid
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_fully_paid
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_fully_paid
+msgid "Cobrada"
+msgstr "Cobrada"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__company_id
+msgid "Compañía"
+msgstr "Compañía"
+
+#. module: account_invoice_late_interest
+#: model:ir.model,name:account_invoice_late_interest.model_account_late_interest_config
+msgid "Configuración de intereses de demora"
+msgstr "Configuración de xuros de demora"
+
+#. module: account_invoice_late_interest
+#: model:ir.model,name:account_invoice_late_interest.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__currency_id
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_account_late_interest_config_form
+msgid "D. Nombre Apellido Apellido"
+msgstr "D. Nome Apelido Apelido"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__representative_vat
+msgid "DNI del representante"
+msgstr "DNI do representante"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Desde"
+msgstr "Desde"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_applicable
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_applicable
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_applicable
+msgid "Devenga intereses de demora"
+msgstr "Devenga xuros de demora"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Dicha factura cambió de estado, en fecha"
+msgstr "A dita factura cambiou de estado, na data"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__notification_address
+msgid "Domicilio a efectos de notificaciones"
+msgstr "Domicilio a efectos de notificacións"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Días"
+msgstr "Días"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_days
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_days
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_days
+msgid "Días de demora"
+msgstr "Días de demora"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_bank_statement_line__late_interest_enabled
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_move__late_interest_enabled
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_payment__late_interest_enabled
+msgid ""
+"El contacto tiene alguna de las etiquetas de la configuración de intereses "
+"de demora."
+msgstr ""
+"O contacto ten algunha das etiquetas da configuración de xuros de demora."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "En"
+msgstr "En"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_fsm_location__late_interest_addressee
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_fsm_person__late_interest_addressee
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_res_brand__late_interest_addressee
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_res_partner__late_interest_addressee
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_res_users__late_interest_addressee
+msgid "Encabezado de reclamación de intereses"
+msgstr "Cabeceira de reclamación de xuros"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_fsm_location__late_interest_addressee
+#: model:ir.model.fields,help:account_invoice_late_interest.field_fsm_person__late_interest_addressee
+#: model:ir.model.fields,help:account_invoice_late_interest.field_res_brand__late_interest_addressee
+#: model:ir.model.fields,help:account_invoice_late_interest.field_res_partner__late_interest_addressee
+#: model:ir.model.fields,help:account_invoice_late_interest.field_res_users__late_interest_addressee
+msgid ""
+"Encabezado del escrito de reclamación, p. ej. «AL EXCMO. CONCELLO DE LUGO» o"
+" «A LA EXCMA. DIPUTACIÓN DE A CORUÑA». Si se deja vacío se usa «AL EXCMO. » "
+"seguido del nombre del cliente."
+msgstr ""
+"Cabeceira do escrito de reclamación, p. ex. «AO EXCMO. CONCELLO DE LUGO» ou "
+"«Á EXCMA. DEPUTACIÓN DA CORUÑA». Se se deixa baleiro úsase «AO EXCMO. » "
+"seguido do nome do cliente."
+
+#. module: account_invoice_late_interest
+#: model:ir.model,name:account_invoice_late_interest.model_report_account_invoice_late_interest_report_late_interest_claim
+msgid "Escrito de reclamación de intereses de demora"
+msgstr "Escrito de reclamación de xuros de demora"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid "Esta factura no ha devengado intereses de demora."
+msgstr "Esta factura non devengou xuros de demora."
+
+#. module: account_invoice_late_interest
+#. odoo-python
+#: code:addons/account_invoice_late_interest/models/report_late_interest_claim.py:0
+#, python-format
+msgid "Estas facturas no han devengado intereses de demora: %s"
+msgstr "Estas facturas non devengaron xuros de demora: %s"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__partner_category_ids
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_account_late_interest_config_form
+msgid "Etiquetas de contacto"
+msgstr "Etiquetas de contacto"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid "Factura cobrada con"
+msgstr "Factura cobrada con"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid "Factura vencida:"
+msgstr "Factura vencida:"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Fdo.:"
+msgstr "Asdo.:"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_recognition_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_recognition_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_recognition_date
+msgid "Fecha de aprobación de la conformidad"
+msgstr "Data de aprobación da conformidade"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_registration_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_registration_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_registration_date
+msgid "Fecha de presentación (FACe)"
+msgstr "Data de presentación (FACe)"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_bank_statement_line__late_interest_registration_date
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_move__late_interest_registration_date
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_payment__late_interest_registration_date
+msgid ""
+"Fecha de presentación de la factura en el registro administrativo / FACe. "
+"Solo se usa en el escrito de reclamación; si se deja vacía se usa la fecha "
+"de factura."
+msgstr ""
+"Data de presentación da factura no rexistro administrativo / FACe. Só se usa"
+" no escrito de reclamación; se se deixa baleira úsase a data da factura."
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_bank_statement_line__late_interest_recognition_date
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_move__late_interest_recognition_date
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_payment__late_interest_recognition_date
+msgid ""
+"Fecha en la que la factura pasó al estado «Contabilizada la obligación "
+"reconocida». Solo se usa en el escrito de reclamación."
+msgstr ""
+"Data na que a factura pasou ao estado «Contabilizada a obriga recoñecida». "
+"Só se usa no escrito de reclamación."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid "Fechas"
+msgstr "Datas"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__compensation
+msgid "Gastos de cobro por factura"
+msgstr "Gastos de cobramento por factura"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Hasta"
+msgstr "Ata"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_account_late_interest_config_form
+msgid "Importes"
+msgstr "Importes"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_late_interest_config__compensation
+msgid "Indemnización fija por costes de cobro (art. 8 Ley 3/2004)."
+msgstr "Indemnización fixa por custos de cobro (art. 8 Lei 3/2004)."
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_compensation
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_compensation
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_compensation
+msgid "Indemnización por costes de cobro"
+msgstr "Indemnización por custos de cobro"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Intereses"
+msgstr "Xuros"
+
+#. module: account_invoice_late_interest
+#. odoo-python
+#: code:addons/account_invoice_late_interest/models/account_late_interest_config.py:0
+#: model:ir.actions.server,name:account_invoice_late_interest.action_account_late_interest_config
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_amount
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_amount
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_amount
+#: model:ir.ui.menu,name:account_invoice_late_interest.menu_account_late_interest_config
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_account_late_interest_config_form
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+#, python-format
+msgid "Intereses de demora"
+msgstr "Xuros de demora"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_enabled
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_enabled
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_enabled
+msgid "Intereses de demora activos"
+msgstr "Xuros de demora activos"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Intereses:"
+msgstr "Xuros:"
+
+#. module: account_invoice_late_interest
+#: model:ir.model,name:account_invoice_late_interest.model_account_move
+msgid "Journal Entry"
+msgstr "Asento contable"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "La factura"
+msgstr "A factura"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config____last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_detail_html
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_detail_html
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_detail_html
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid "Liquidación"
+msgstr "Liquidación"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__city
+msgid "Lugar de firma"
+msgstr "Lugar de sinatura"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"Por todo lo anterior, y con amparo en lo dispuesto en el artículo 199 de la Ley 9/2017, de 8\n"
+"                        de noviembre, de Contratos del Sector Público, SOLICITO a"
+msgstr ""
+"Por todo o anterior, e ao abeiro do disposto no artigo 199 da Lei 9/2017, do 8\n"
+"                        de novembro, de Contratos do Sector Público, SOLICITO a"
+
+#. module: account_invoice_late_interest
+#: model:ir.actions.report,name:account_invoice_late_interest.action_report_late_interest_claim
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_partner_property_form_late_interest
+msgid "Reclamación de intereses de demora"
+msgstr "Reclamación de xuros de demora"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_account_late_interest_config_form
+msgid "Reclamante"
+msgstr "Reclamante"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__representative_name
+msgid "Representante"
+msgstr "Representante"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.constraint,message:account_invoice_late_interest.constraint_account_late_interest_config_company_uniq
+msgid "Solo puede haber una configuración por compañía."
+msgstr "Só pode haber unha configuración por empresa."
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_late_interest_config__partner_category_ids
+msgid ""
+"Solo se calculan y reclaman intereses de demora en las facturas de los "
+"contactos que tengan alguna de estas etiquetas."
+msgstr ""
+"Só se calculan e reclaman xuros de demora nas facturas dos contactos que "
+"teñan algunha destas etiquetas."
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_bank_statement_line__late_interest_due_date_manual
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_move__late_interest_due_date_manual
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_payment__late_interest_due_date_manual
+msgid ""
+"Sustituye el vencimiento legal calculado. Los intereses se devengan desde el"
+" día siguiente."
+msgstr ""
+"Substitúe o vencemento legal calculado. Os xuros devenganse desde o día "
+"seguinte."
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_late_interest_config__representation_document
+msgid "Texto del escrito: «… y para lo cual se acompaña <este texto>»."
+msgstr "Texto do escrito: «… e para o cal se achega <este texto>»."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Tipo anual"
+msgstr "Tipo anual"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_late_interest_config__rate
+msgid "Tipo de interés nominal anual (%)"
+msgstr "Tipo de xuro nominal anual (%)"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_late_interest_config__rate
+msgid ""
+"Tipo legal de interés de demora (art. 7 Ley 3/2004): tipo del BCE + 8 "
+"puntos, publicado cada semestre en el BOE. 2.º semestre de 2026: 10,40 %."
+msgstr ""
+"Tipo legal de xuro de demora (art. 7 Lei 3/2004): tipo do BCE + 8 puntos, "
+"publicado cada semestre no BOE. 2.º semestre de 2026: 10,40 %."
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_total
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_total
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_total
+msgid "Total a reclamar"
+msgstr "Total a reclamar"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "Total:"
+msgstr "Total:"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_due_date_manual
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_due_date_manual
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_due_date_manual
+msgid "Vencimiento a efectos de demora (manual)"
+msgstr "Vencemento a efectos de demora (manual)"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_bank_statement_line__late_interest_due_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_move__late_interest_due_date
+#: model:ir.model.fields,field_description:account_invoice_late_interest.field_account_payment__late_interest_due_date
+msgid "Vencimiento legal"
+msgstr "Vencemento legal"
+
+#. module: account_invoice_late_interest
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_bank_statement_line__late_interest_due_date
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_move__late_interest_due_date
+#: model:ir.model.fields,help:account_invoice_late_interest.field_account_payment__late_interest_due_date
+msgid ""
+"Vencimiento pactado, 30 días si no consta, con un máximo de 60 días desde la"
+" fecha de factura (art. 4 Ley 3/2004), salvo que se indique uno manual."
+msgstr ""
+"Vencemento pactado, 30 días se non consta, cun máximo de 60 días desde a "
+"data de factura (art. 4 Lei 3/2004), salvo que se indique un manual."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid ""
+"días de demora.\n"
+"                    Intereses de demora devengados:"
+msgstr ""
+"días de demora.\n"
+"                    Xuros de demora devengados:"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.view_move_form_late_interest
+msgid ""
+"días de demora.\n"
+"                    Intereses de demora reclamables:"
+msgstr ""
+"días de demora.\n"
+"                    Xuros de demora reclamables:"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"días desde\n"
+"                            la presentación de la factura anteriormente mencionada y el pago de la misma."
+msgstr ""
+"días desde\n"
+"                            a presentación da factura anteriormente mencionada e o pagamento da mesma."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"días desde la\n"
+"                            presentación de la factura anteriormente mencionada sin que se haya producido su pago\n"
+"                            completo."
+msgstr ""
+"días desde a\n"
+"                            presentación da factura anteriormente mencionada sen que se producise o seu pagamento\n"
+"                            completo."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "el abajo firmante emitió a"
+msgstr "o abaixo asinante emitiu a"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "fecha de cálculo, y en adelante hasta la fecha de su completo pago,"
+msgstr "data de cálculo, e en diante ata a data do seu completo pagamento,"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "fecha de su completo pago,"
+msgstr "data do seu completo pagamento,"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"haciendo en este momento expresa indicación de que, tal y como señala el mencionado precepto,\n"
+"                        transcurrido un mes desde la presentación del presente escrito se entenderá reconocido el\n"
+"                        devengo de intereses y el abajo firmante podrá formular recurso contencioso-administrativo\n"
+"                        contra la inactividad de esta Administración, pudiendo solicitar como medida cautelar el pago\n"
+"                        inmediato de la deuda."
+msgstr ""
+"facendo neste momento expresa indicación de que, tal e como sinala o mencionado precepto,\n"
+"                        transcorrido un mes desde a presentación do presente escrito entenderase recoñecido o\n"
+"                        devengo de xuros e o abaixo asinante poderá formular recurso contencioso-administrativo\n"
+"                        contra a inactividade desta Administración, podendo solicitar como medida cautelar o pagamento\n"
+"                        inmediato da débeda."
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "han transcurrido"
+msgstr "transcorreron"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "hasta el"
+msgstr "ata o"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "la factura"
+msgstr "a factura"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "no ha devengado intereses de demora."
+msgstr "non devengou xuros de demora."
+
+#. module: account_invoice_late_interest
+#: model:ir.actions.report,print_report_name:account_invoice_late_interest.action_report_late_interest_claim
+msgid "object._get_late_interest_claim_filename()"
+msgstr ""
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "por"
+msgstr "por"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"que\n"
+"                        proceda a cumplir con su obligación de satisfacer los correspondientes intereses de demora\n"
+"                        desde el"
+msgstr ""
+"que\n"
+"                        proceda a cumprir coa súa obrigación de satisfacer os correspondentes xuros de demora\n"
+"                        desde o"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid "transcurrieron"
+msgstr "transcorreron"
+
+#. module: account_invoice_late_interest
+#: model_terms:ir.ui.view,arch_db:account_invoice_late_interest.report_late_interest_claim_document
+msgid ""
+"«La Administración tendrá la obligación de abonar el precio dentro de los treinta días\n"
+"                        siguientes a la fecha de aprobación de las certificaciones de obra o de los documentos que\n"
+"                        acrediten la conformidad con lo dispuesto en el contrato de los bienes entregados o servicios\n"
+"                        prestados, sin perjuicio de lo establecido en el apartado 4 del artículo 210, y si se\n"
+"                        demorase, deberá abonar al contratista, a partir del cumplimiento de dicho plazo de treinta\n"
+"                        días los intereses de demora y la indemnización por los costes de cobro en los términos\n"
+"                        previstos en la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha\n"
+"                        contra la morosidad en las operaciones comerciales. Para que haya lugar al inicio del cómputo\n"
+"                        de plazo para el devengo de intereses, el contratista deberá haber cumplido la obligación de\n"
+"                        presentar la factura ante el registro administrativo correspondiente en los términos\n"
+"                        establecidos en la normativa vigente sobre factura electrónica, en tiempo y forma, en el\n"
+"                        plazo de treinta días desde la fecha de entrega efectiva de las mercancías o la prestación\n"
+"                        del servicio.»"
+msgstr ""
+"«A Administración terá a obrigación de abonar o prezo dentro dos trinta días\n"
+"                        seguintes á data de aprobación das certificacións de obra ou dos documentos que\n"
+"                        acrediten a conformidade co disposto no contrato dos bens entregados ou servizos\n"
+"                        prestados, sen prexuízo do establecido no apartado 4 do artigo 210, e se se\n"
+"                        demorase, deberá abonar ao contratista, a partir do cumprimento do dito prazo de trinta\n"
+"                        días os xuros de demora e a indemnización polos custos de cobro nos termos\n"
+"                        previstos na Lei 3/2004, do 29 de decembro, pola que se establecen medidas de loita\n"
+"                        contra a morosidade nas operacións comerciais. Para que haxa lugar ao inicio do cómputo\n"
+"                        do prazo para o devengo de xuros, o contratista deberá ter cumprido a obrigación de\n"
+"                        presentar a factura ante o rexistro administrativo correspondente nos termos\n"
+"                        establecidos na normativa vixente sobre factura electrónica, en tempo e forma, no\n"
+"                        prazo de trinta días desde a data de entrega efectiva das mercadorías ou a prestación\n"
+"                        do servizo.»"
