@@ -20,9 +20,9 @@ msgstr ""
 #. module: contacts_cuenta_contable
 #: model_terms:ir.ui.view,arch_db:contacts_cuenta_contable.view_partner_tree_inherit
 msgid "Account Payable"
-msgstr "Cuenta por cobrar"
+msgstr "Cuenta por pagar"
 
 #. module: contacts_cuenta_contable
 #: model_terms:ir.ui.view,arch_db:contacts_cuenta_contable.view_partner_tree_inherit
 msgid "Account Receivable"
-msgstr "Cuenta por pagar"
+msgstr "Cuenta por cobrar"
